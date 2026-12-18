@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+</head>
+<body>
+
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Information</legend>
+
+      <!-- Name (Text Input) -->
+      <label for="student-name">Name:</label>
+      <input type="text" id="student-name" name="name" placeholder="Enter your full name" required>
+      <br><br>
+
+      <!-- Email (Email Input) -->
+      <label for="student-email">Email:</label>
+      <input type="email" id="student-email" name="email" placeholder="student@example.com" required>
+      <br><br>
+
+      <!-- Age (Number Input) -->
+      <label for="student-age">Age:</label>
+      <input type="number" id="student-age" name="age" min="5" max="100" required>
+      <br><br>
+
+      <!-- Gender (Radio Buttons) -->
+      <span>Gender:</span>
+      <input type="radio" id="gender-male" name="gender" value="male" required>
+      <label for="gender-male">Male</label>
+
+      <input type="radio" id="gender-female" name="gender" value="female">
+      <label for="gender-female">Female</label>
+
+      <input type="radio" id="gender-other" name="gender" value="other">
+      <label for="gender-other">Other</label>
+      <br><br>
+
+      <!-- Favourite Subject (Dropdown with 3 Options) -->
+      <label for="fav-subject">Favourite Subject:</label>
+      <select id="fav-subject" name="favourite_subject" required>
+        <option value="" disabled selected>-- Select a Subject --</option>
+        <option value="mathematics">Mathematics</option>
+        <option value="science">Science</option>
+        <option value="computer_science">Computer Science</option>
+      </select>
+      <br><br>
+
+      <!-- Submit and Reset Buttons -->
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+
+    </fieldset>
+  </form>
+
+</body>
+</html>
