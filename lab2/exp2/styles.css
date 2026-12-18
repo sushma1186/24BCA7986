@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #476c7a;
+}
+
+.container {
+    width: 550px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+h2 {
+    text-align: center;
+    background: #edf0f2;
+    color: gray;
+    padding: 20px;
+    margin: 0;
+}
+
+form {
+    padding: 30px;
+}
+
+label {
+    display: block;
+    color: #20b99c;
+    font-weight: bold;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]):not([type="file"]),
+select,
+textarea {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+}
+
+.row div {
+    flex: 1;
+    min-width: 0;
+}
+
+.income {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.income input {
+    width: 75%;
+}
+
+#amount {
+    background: #20b99c;
+    color: white;
+    padding: 6px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    width: 100%;
+}
+
+button {
+    display: block;
+    margin-left: auto;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #20b99c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
